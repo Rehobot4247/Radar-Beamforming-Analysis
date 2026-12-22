@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radar-beamforming"
+version = "0.1.0"
+description = "Adaptive radar beamforming: find a weak target next to a strong jammer"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Rehobot Bekele Buruso" }]
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+dev = ["matplotlib", "pytest"]
+
+[tool.setuptools]
+packages = ["radarbf"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
